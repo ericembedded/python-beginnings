@@ -4,4 +4,4 @@ if temp >= 60:
 elif temp >=40:
     print("Warnings:Turn on cooling fan.")
 else:
-    print("Everything is nromal")
+    print("Everything is normal")
